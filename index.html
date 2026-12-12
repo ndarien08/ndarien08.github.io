@@ -126,6 +126,10 @@
     .lightbox{position:fixed;inset:0;z-index:50;background:rgba(1,7,15,.92);display:none;align-items:center;justify-content:center;padding:30px;cursor:zoom-out}
     .lightbox.open{display:flex}
     .lightbox img{max-width:min(1100px,94vw);max-height:88vh;object-fit:contain;border-radius:10px}
+    .lightbox .lb-nav{top:50%;transform:translateY(-50%);padding:12px 16px;font-size:20px;line-height:1}
+    .lightbox #lbPrev{left:20px;right:auto}.lightbox #lbNext{right:20px}
+    .lightbox .lb-count{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font:14px var(--mono);color:var(--muted)}
+    .photo-badge{position:absolute;right:10px;bottom:10px;font:13px var(--mono);background:rgba(1,7,15,.75);color:#fff;padding:4px 9px;border-radius:6px;pointer-events:none}
     .lightbox button{position:absolute;top:22px;right:25px;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 13px;cursor:pointer}
     @media(max-width:850px){
       .hero-grid{grid-template-columns:1fr;gap:38px}.hero-panel{max-width:520px}
@@ -247,17 +251,17 @@
         </div>
         <div class="projects">
           <article class="project" data-category="embedded pcb">
-            <div class="project-visual"><img src="images/STDISP/STDISP-top.png" alt="STM32F7 screen controller board top view" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><span class="visual-fallback" hidden>STM32F7 · 6-layer PCB</span></div>
+            <div class="project-visual"><img src="images/STDISP/STDISP-top.png" data-images="images/STDISP/STDISP-top.png,images/STDISP/STDISP-bottom.png,images/STDISP/STDISP-angled_top.png,images/STDISP/STDISP-angled_bottom.png" alt="STM32F7 screen controller board top view" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><span class="visual-fallback" hidden>STM32F7 · 6-layer PCB</span></div>
             <div class="project-body"><div class="project-meta">01 / Embedded hardware</div><h3>STM32F7 Screen Controller Board</h3><p>Custom display-controller platform built around an STM32F7, with an ESP32-C6 coprocessor for wireless connectivity and remote-control capabilities.</p><div class="project-bottom"><div class="tags"><span class="tag">STM32F7</span><span class="tag">ESP32-C6</span><span class="tag">6-layer PCB</span></div><button class="details-btn" aria-expanded="false">View details +</button></div></div>
             <div class="project-details"><p>Designed as the central controller of a smart-home ecosystem. The display uses an 8080 parallel interface; the board measures 95.46 × 81.61 mm.</p><a href="projects/STDISP/STDISP-fabrication.pdf" target="_blank" rel="noopener">Fabrication documentation ↗</a></div>
           </article>
           <article class="project" data-category="embedded pcb">
-            <div class="project-visual"><img src="images/EnviroNode/NOBG/ENVIRONODE_ESP32BG.png" alt="ESP32-C6 environmental sensor node board" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><span class="visual-fallback" hidden>ESP32-C6 · Sensor node</span></div>
+            <div class="project-visual"><img src="images/EnviroNode/NOBG/ENVIRONODE_ESP32BG.png" data-images="images/EnviroNode/NOBG/ENVIRONODE_ESP32BG.png,images/EnviroNode/NOBG/ENVIRONODE_ESP32BBG.png,images/EnviroNode/ENVIRONODE_ESP32A.png,images/EnviroNode/ENVIRONODE_ESP32AB.png,images/EnviroNode/BOARDCAPTURESENSOR.PNG,images/EnviroNode/BOARDCAPTURESENSOR2.PNG" alt="ESP32-C6 environmental sensor node board" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><span class="visual-fallback" hidden>ESP32-C6 · Sensor node</span></div>
             <div class="project-body"><div class="project-meta">02 / IoT &amp; embedded</div><h3>ESP32-C6 Environmental Sensor Node</h3><p>Wireless monitoring node designed to collect environmental measurements and transmit them to a central controller.</p><div class="project-bottom"><div class="tags"><span class="tag">ESP32-C6</span><span class="tag">Wi-Fi</span><span class="tag">Bluetooth</span></div><button class="details-btn" aria-expanded="false">View details +</button></div></div>
             <div class="project-details"><p>Designed as a peripheral node in a smart-home system, collecting temperature, humidity and air-quality data for centralized processing and visualization.</p></div>
           </article>
           <article class="project" data-category="embedded pcb">
-            <div class="project-visual"><img src="images/MCUSTM32BT/MCUSTM32BT-top.png" alt="STM32WB65 development board top view" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><span class="visual-fallback" hidden>STM32WB65 · BLE board</span></div>
+            <div class="project-visual"><img src="images/MCUSTM32BT/MCUSTM32BT-top.png" data-images="images/MCUSTM32BT/MCUSTM32BT-top.png,images/MCUSTM32BT/MCUSTM32BT-bottom.png,images/MCUSTM32BT/MCUSTM32BT-angled_top.png,images/MCUSTM32BT/MCUSTM32BT-angled_bottom.png" alt="STM32WB65 development board top view" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><span class="visual-fallback" hidden>STM32WB65 · BLE board</span></div>
             <div class="project-body"><div class="project-meta">03 / Wireless development</div><h3>STM32WB65 Development Board</h3><p>Six-layer development platform based on the STM32WB65 wireless microcontroller for embedded and Bluetooth Low Energy experimentation.</p><div class="project-bottom"><div class="tags"><span class="tag">STM32WB65</span><span class="tag">BLE</span><span class="tag">KiCad</span></div><button class="details-btn" aria-expanded="false">View details +</button></div></div>
             <div class="project-details"><p>67 × 49 mm development board powered through USB-C. Created to support embedded-system development and BLE applications.</p><a href="projects/MCUSTM32BT/MCUSTM32BT-schematic.pdf" target="_blank" rel="noopener">Schematic PDF ↗</a><a href="projects/MCUSTM32BT/MCUSTM32BT-fabrication.pdf" target="_blank" rel="noopener">Fabrication docs ↗</a></div>
           </article>
@@ -276,7 +280,7 @@
   </main>
 
   <footer class="container"><span>© <span id="year"></span> Darien Rosario Pimentel</span><span>Designed &amp; built with HTML, CSS and JavaScript</span></footer>
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project image preview"><button id="lightboxClose" aria-label="Close image preview">Close ✕</button><img src="" alt="" id="lightboxImage"></div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project image preview"><button id="lightboxClose" aria-label="Close image preview">Close ✕</button><button class="lb-nav" id="lbPrev" aria-label="Previous image">&#8249;</button><img src="" alt="" id="lightboxImage"><button class="lb-nav" id="lbNext" aria-label="Next image">&#8250;</button><div class="lb-count" id="lbCount"></div></div>
 
   <script>
     const root = document.documentElement;
@@ -321,14 +325,45 @@
 
     const lightbox = document.getElementById('lightbox');
     const lightboxImage = document.getElementById('lightboxImage');
-    document.querySelectorAll('.project-visual img').forEach(img => img.addEventListener('click', () => {
-      if (!img.naturalWidth) return;
-      lightboxImage.src = img.src; lightboxImage.alt = img.alt; lightbox.classList.add('open');
-    }));
+    let gallery = [], idx = 0, touchX = null;
+    const lbPrev = document.getElementById('lbPrev'), lbNext = document.getElementById('lbNext'), lbCount = document.getElementById('lbCount');
+    function showImage(i){
+      idx = (i + gallery.length) % gallery.length;
+      lightboxImage.src = gallery[idx];
+      lbCount.textContent = (idx + 1) + ' / ' + gallery.length;
+      const multi = gallery.length > 1;
+      lbPrev.hidden = lbNext.hidden = lbCount.hidden = !multi;
+    }
+    document.querySelectorAll('.project-visual img').forEach(img => {
+      const list = (img.dataset.images || img.getAttribute('src')).split(',');
+      if (list.length > 1) {
+        const badge = document.createElement('span');
+        badge.className = 'photo-badge'; badge.textContent = list.length + ' photos';
+        img.parentElement.appendChild(badge);
+      }
+      img.addEventListener('click', () => {
+        if (!img.naturalWidth) return;
+        gallery = list; lightboxImage.alt = img.alt;
+        showImage(0); lightbox.classList.add('open');
+      });
+    });
     function closeLightbox(){ lightbox.classList.remove('open'); lightboxImage.src=''; }
     document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+    lbPrev.addEventListener('click', e => { e.stopPropagation(); showImage(idx - 1); });
+    lbNext.addEventListener('click', e => { e.stopPropagation(); showImage(idx + 1); });
     lightbox.addEventListener('click', event => { if (event.target === lightbox) closeLightbox(); });
-    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeLightbox(); });
+    lightbox.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, {passive:true});
+    lightbox.addEventListener('touchend', e => {
+      if (touchX === null) return;
+      const dx = e.changedTouches[0].clientX - touchX; touchX = null;
+      if (Math.abs(dx) > 50) showImage(idx + (dx < 0 ? 1 : -1));
+    });
+    document.addEventListener('keydown', event => {
+      if (!lightbox.classList.contains('open')) return;
+      if (event.key === 'Escape') closeLightbox();
+      if (event.key === 'ArrowLeft') showImage(idx - 1);
+      if (event.key === 'ArrowRight') showImage(idx + 1);
+    });
 
     const observer = new IntersectionObserver(entries => entries.forEach(entry => {
       if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
